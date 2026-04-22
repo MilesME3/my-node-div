@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Guides&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <title>Contact</title>
+        <link rel="stylesheet" type="text/css" href="hamburger.css">
+    </head>
+    <body>
+        <a href="/"><img src="Logo.png" alt="Logo" id="logo"></a>
+        <nav class="navbar">
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/browl">Browl</a></li>
+            </ul>
+        </nav>
+        <aside class="sidebar">Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
+
+The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.</aside>
+        <main class="form-page">
+            <h1>Contact</h1>
+            <p>Please feel free to reach out to me using the information below:</p>
+            <form id="contactForm" action="#" method="post" novalidate>
+                <div class="form-group">
+                    <label for="name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Jane Smith" autocomplete="name" required>
+                    <span class="error-msg" id="fullNameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="jane.smith@example.com" autocomplete="email" required>
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" autocomplete="tel" required>
+                    <span class="error-msg" id="phoneError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="reason">Reason for Contacting <span class="required">*</span></label>
+                    <select id="reason" name="reason" required>
+                        <option value="">Select a reason</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="support">Customer Support</option>
+                        <option value="questions">Sales Questions</option>
+                        <option value="feedback">Feedback</option>
+                        <optuion value="other">Other</option>
+                    </select>
+                    <span class="error-msg" id="reasonError"></span>
+                </div>
+                <fieldset class="form-group">
+                    <legend>Preferred Contact Method <span class="required">*</span></legend>
+                    <div class="radio-group">
+                        <input type="radio" id="contactEmail" name="contactMethod" value="email" required>
+                        <label for="contactEmail">Email</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="contactPhone" name="contactMethod" value="phone">
+                        <label for="contactPhone">Phone</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="contactEither" name="contactMethod" value="either">
+                        <label for="contactEither">Either is fine</label>
+                    </div>
+                    <span class="error-msg" id="contactMethodError"></span>
+                </fieldset>
+                <fieldset class="form-group">
+                    <legend>I am interested in (select all that apply)</legend>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="svcConsulting" name="services" value="consulting">
+                        <label for="svcConsulting">Consulting</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="svcDesign" name="services" value="design">
+                        <label for="svcDesign">Design Services</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="svcTraining" name="services" value="training">
+                        <label for="svcTraining">Training</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="svcSupport" name="services" value="support">
+                        <label for="svcSupport">Ongoing Support</label>
+                    </div>
+                </fieldset>
+                <div class="form-group">
+                    <label for="callbackDate">Preferred Callback Date</label>
+                    <input type="date" id="callbackDate" name="callbackDate" min="2024-01-01">
+                </div>
+                <div class="form-group">
+                    <label for="employees">Number of Employees</label>
+                    <input type="number" id="employees" name="employees" min="1" max="10000" placeholder="e.g. 25">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you..." maxlength="1000" required></textarea>
+                    <small class="hint">Maximum 1000 characters</small>
+                    <span class="error-msg" id="messageError"></span>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit">Send Message</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+            </form>
+            <img src="Change 1.png" alt="change_one" id="change_one" loading="lazy">
+        </main>
+        <footer class="footer">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+
+Why do we use it?
+It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</footer>
+    </body>
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</html>
