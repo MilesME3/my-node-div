@@ -1,6 +1,15 @@
+/* 
+CSS Enhancements Reflection:
+
+I used the root to make varibles to help standerdize coloring snd spacing.
+I made the links and pictures more useful to help people see that they can guide you to other pages.
+Added animations to the second picture to make it load easier.
+Added a background color to make the contact page more full.
+*/
+
 /* ---------- Navbar ---------- */
 .navbar {
-    background-color: #c0392b;
+    background-color: var(--third-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -16,6 +25,10 @@
 .nav-links {
     display: flex;
     gap: 20px;
+}
+
+.nav-links:hover {
+    transform: translateX(10px);
 }
 
 .nav-links.active {
@@ -154,19 +167,23 @@ body {
 
 #logo {
     height: 50px;
-    margin: 1rem;
+    margin: var(--spacing);
     grid-area: logo;
 }
 
+#logo:hover {
+    transform: scale(1.1) translateY(-5px);
+}
+
 aside {
-    background-color: #1a3560;
+    background-color: var(--secondary-color);
     font-family: 'Times New Roman', Times, serif;
     grid-area: sidebar;
 }
 
 main {
-    background-color: #1a6b3c;
-    font-family: 'Arial', sans-serif;
+    background-color: var(--primary-color);
+    font-family: var(--main-font);
     grid-area: main;
 }
 
@@ -234,4 +251,30 @@ p {
 
 #change_one{
     height: 50px;
+}
+
+:root{
+    --primary-color: #261A82;
+    --secondary-color: green;
+    --third-color: #C78787;
+    --main-font: Arial, Times;
+    --spacing: 10px
+}
+
+body{
+    background: #514d75;
+    background: linear-gradient(90deg,rgba(81, 77, 117, 1) 9%, rgba(179, 111, 168, 1) 31%, rgba(145, 97, 97, 1) 60%, rgba(199, 181, 18, 1) 92%);
+}
+
+@keyframes fadeIn{
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 100;
+    }
+}
+
+#change_one {
+    animation: fadeIn 2s ease-in;
 }
